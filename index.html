@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Valentine Fun Page</title>
+
+  <style>
+    body {
+      background: linear-gradient(to bottom, #ffefba, #ffffff);
+      text-align: center;
+      font-family: 'Comic Sans MS', sans-serif;
+      margin-top: 100px;
+    }
+
+    h2 {
+      font-size: 28px;
+      color: #d6336c;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 12px;
+      margin: 10px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    .no {
+      background: #ffe0e6;
+      color: #d6336c;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Do you like chocolate? 🍫💖</h2>
+
+  <button class="yes" onclick="yesClick()">Yes 😍</button>
+  <button class="no" onclick="noClick()">No 😭</button>
+
+  <p id="message"></p>
+
+  <script>
+    function yesClick() {
+      document.getElementById("message").innerHTML =
+        "Yay! Chocolate lovers unite! 💕🍫";
+    }
+
+    function noClick() {
+      document.getElementById("message").innerHTML =
+        "No worries, more chocolate for me 😏🍫";
+    }
+  </script>
+
+</body>
+</html>
